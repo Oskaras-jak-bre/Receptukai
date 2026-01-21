@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="visas">
+      <div id="pavadinimas">
+        <h1>Pasirinkite receptą:</h1>
+      </div>
+      <div id="receptai"></div>
+      <div id="porcijos">
+        <h1>Kiek porcijų gaminsite?</h1>
+        <div class="slider-container">
+          <input id="slinkis" type="range" min="1" max="100" value="1" />
+          <output id="skaicius" for="slinkis">1</output>
+        </div>
+      </div>
+      <div id="ingridientai">
+        <h1>Jums reikės šių ingridientų, tokiais kiekiais:</h1>
+        <div id="Ingridientu-sarasas"></div>
+      </div>
+    </div>
+  </body>
+</html>
